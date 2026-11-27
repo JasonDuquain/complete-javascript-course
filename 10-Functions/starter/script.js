@@ -20,4 +20,4 @@ createBooking('LH123', 2, 800)
 createBooking('LH123', 5);
 
 
-createBooking();
+createBooking('q');
