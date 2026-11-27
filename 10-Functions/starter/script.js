@@ -1,6 +1,6 @@
 'use strict';
 
-const createBooking = function(flightNum, numPassengers, price) {
+const createBooking = function(flightNum, numPassengers = 1, price = 199 * numPassengers) {
 
     const bookings = [];
     
@@ -16,3 +16,5 @@ const createBooking = function(flightNum, numPassengers, price) {
 }
 
 createBooking('LH123');
+createBooking('LH123', 2, 800)
+createBooking('LH123', 5)
