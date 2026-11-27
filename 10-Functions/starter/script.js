@@ -15,9 +15,10 @@ const createBooking = function(flightNum, numPassengers = 1, price = 199 * numPa
     
 }
 
+
 createBooking('LH123');
 createBooking('LH123', 2, 800)
-createBooking('LH123', 5);
+createBooking('LH123', 3);
 
 
 createBooking('q');
