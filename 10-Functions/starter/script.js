@@ -21,4 +21,18 @@ createBooking('LH123', 2, 800)
 createBooking('LH123', 3);
 
 
+createBooking('LH123', 3);
+createBooking('LH123', 3);
+createBooking('LH123', 3);
+
+createBooking('LH123', 3);
+createBooking('LH123', 3);
+createBooking('LH123', 3);
+createBooking('LH123', 3);
+createBooking('LH123', 3);
+
+
 createBooking('q');
+
+
+

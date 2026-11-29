@@ -10,3 +10,10 @@ const countriesContainer = document.querySelector('.countries');
 // https://api.bigdatacloud.net/data/reverse-geocode-client?latitude=${lat}&longitude=${lng}
 
 ///////////////////////////////////////
+
+
+console.log('hay')
+
+
+console.log('************* 888888 ----------------- 5555555555555555555555555555555555');
+
