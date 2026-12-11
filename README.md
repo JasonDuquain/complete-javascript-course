@@ -1,4 +1,7 @@
-# Course Material and FAQ for my Complete JavaScript Course
+
+
+
+Course Material and FAQ for my Complete JavaScript Course
 
 This branch of the repo contains starter files and final code for all sections and projects of the course, **exactly as shown in the videos**.
 
@@ -68,6 +71,6 @@ There is also a the [updates-and-fixes](https://github.com/jonasschmedtmann/comp
 
 **A:** No, for the simple reason that I want this repository to contain the _exact_ same code that is shown in the videos. _However, please feel free to add an issue if you found one._
 
-### Q14: I'm looking for the old course version (v1) files. Where can I find them?
+### Q14: I'm looking for the old course version files. Where can I find them?
 
 **A:** They are in this same repo, but in the [v1 branch](https://github.com/jonasschmedtmann/complete-javascript-course/tree/v1). So just go to [v1](https://github.com/jonasschmedtmann/complete-javascript-course/tree/v1), and download the code from there.
