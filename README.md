@@ -61,7 +61,7 @@ There is also a the [updates-and-fixes](https://github.com/jonasschmedtmann/comp
 
 ### Q11: How do I get my certificate of completion?
 
-**A:** A certificate of completion is provided by Udemy after you complete 100% of the course. After completing the course, just click on the "Your progress" indicator in the top right-hand corner of the course page. If you want to change your name on the certificate, please [contact the Udemy support team](https://support.udemy.com/hc/en-us).
+**A:** A certificate of completion is provided for by Udemy after you complete 100% of the course. After completing the course, just click on the "Your progress" indicator in the top right-hand corner of the course page. If you want to change your name on the certificate, please [contact the Udemy support team](https://support.udemy.com/hc/en-us).
 
 ### Q12: Can you add subtitles in my language?
 
